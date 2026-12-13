@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arah Gerak INFORSA</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/></filter>
+<symbol id="mark" viewBox="0 0 32 32"><path d="M1 10 16 2l15 8-15 8zM1 14l15 8 15-8v5l-15 8-15-8zM1 22l15 8 15-8v3l-15 8-15-8z"/></symbol>
+</defs></svg>
+<header><strong><svg><use href="#mark"/></svg>INFORSA</strong>
+<nav><button id="theme" aria-label="Ganti tema" title="Ganti tema"><svg viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg></button>
+<button id="full" aria-label="Layar penuh"><svg viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></svg><span>Layar penuh</span></button></nav></header>
+<main>
+<h1>Arah Gerak <i>INFORSA</i></h1>
+<section aria-label="Koleksi buku"></section>
+<div class="hint"><svg viewBox="0 0 24 24"><path d="m8 12-2-6q-.45-2 1-2.5t2 1l2.4 6.5q0-2.5 2.7-1.5 1-1.7 3-.5 2-1 3 2l1 4q.5 5-5 6.5-4 1.1-7-2L4 15q-1-2 1.5-2l4 2.5L8 12M2 9H.5M3 4 1.5 3M12 3l1-2"/></svg><span>Klik buku untuk membuka</span></div>
+</main>
+<dialog aria-labelledby="heading"><div class="reader">
+<div class="top"><span id="chapter"></span><button id="closeBook" aria-label="Tutup buku">×</button></div>
+<article tabindex="0" aria-live="polite"></article>
+<footer><button id="prev">Sebelumnya</button><span id="counter"></span><button id="next">Selanjutnya</button></footer>
+</div></dialog>
+<script src="app.js"></script>
+</body></html>
